@@ -954,7 +954,7 @@ pre{font-family:Courier,Monospace;}
 </style>
 <head>
 <meta http-equiv="Content-Type" content="text/html">
-<title></title>
+<title>test</title>
 </head>
 <body>
 <hr>
